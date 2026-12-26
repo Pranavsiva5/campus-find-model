@@ -1,0 +1,17 @@
+Put real photos of the items in this folder (JPG), using exactly these names:
+
+phone.jpg        Blue iPhone 13
+keys.jpg         Silver keychain
+bag.jpg          Black laptop bag
+idcard.jpg       Student ID card
+watch.jpg        Wrist watch
+notebook.jpg     Physics notebook
+calculator.jpg   Calculator
+bottle.jpg       Water bottle
+earbuds.jpg      Earbuds case
+
+Also put these two in the "public" folder (one level up):
+logo.png         your college logo banner (RGU / NAAC / Rathinam)
+campus.jpg       a campus photo for the home page background
+
+If a file is missing, the app shows an icon instead, so nothing breaks.
